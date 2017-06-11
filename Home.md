@@ -1,6 +1,6 @@
 # 西瓜棋(Watermelon Chess)
 
-![main-win](https://github.com/tatwd/watermelon-chess/blob/master/wiki-resources/imags/main-win.png?raw=true)
+![main-win](https://github.com/tatwd/watermelon-chess/blob/master/wiki-resources/imags/main-win-2.png?raw=true)
 
 ## 下载(Download)
 * 安装程序：[watermelon-chess-6.1-install.exe](https://github.com/tatwd/watermelon-chess/raw/master/wiki-resources/downloads/watermelon-chess-6.1-install.exe)
