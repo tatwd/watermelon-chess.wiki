@@ -1,6 +1,6 @@
 # 西瓜棋(Watermelon Chess)
 
-![main-win](https://github.com/tatwd/watermelon-chess/blob/master/wiki-resources/imags/main-win-2.png?raw=true)
+![main-win](https://github.com/tatwd/watermelon-chess/blob/master/wiki-resources/imags/main-win.png?raw=true)
 
 * ## 支持(Support) 
     
